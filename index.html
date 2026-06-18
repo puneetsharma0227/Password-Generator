@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>Password Generator</h1>
+
+        <button
+            id="themeBtn"
+            class="theme-btn"
+            aria-label="Toggle Theme">
+            🌙
+        </button>
+
+    </div>
+
+    <div class="password-card">
+
+        <div class="password-box">
+
+            <input
+                type="password"
+                id="password"
+                readonly
+                placeholder="Generate a password">
+
+            <button id="showBtn">
+                👁
+            </button>
+
+            <button id="copyBtn">
+                Copy
+            </button>
+
+        </div>
+
+        <div id="toast">
+            ✓ Password Copied
+        </div>
+
+        <div class="setting">
+
+            <div class="length-row">
+
+                <label>Password Length</label>
+
+                <span id="lengthValue">
+                    12
+                </span>
+
+            </div>
+
+            <input
+                type="range"
+                id="length"
+                min="4"
+                max="50"
+                value="12">
+
+        </div>
+
+        <div class="options">
+
+            <label>
+                <input type="checkbox" id="uppercase" checked>
+                Uppercase Letters
+            </label>
+
+            <label>
+                <input type="checkbox" id="lowercase" checked>
+                Lowercase Letters
+            </label>
+
+            <label>
+                <input type="checkbox" id="numbers" checked>
+                Numbers
+            </label>
+
+            <label>
+                <input type="checkbox" id="symbols" checked>
+                Symbols
+            </label>
+
+        </div>
+
+        <button
+            id="generateBtn"
+            class="generate-btn">
+
+            Generate Password
+
+        </button>
+
+        <div class="strength-section">
+
+            <div class="strength-header">
+
+                <span>Password Strength</span>
+
+                <span id="strengthText">
+                    Strong
+                </span>
+
+            </div>
+
+            <div class="strength-bar">
+
+                <div id="strengthFill"></div>
+
+            </div>
+
+            <div id="entropyText">
+                Security Score: 0%
+            </div>
+
+        </div>
+
+        <div class="history-section">
+
+            <h3>
+                Recent Passwords
+            </h3>
+
+            <ul id="historyList">
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
